@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Playfair+Display:ital,wght@0,500;1,500&family=Allura&family=Cinzel:wght@600;700&family=Great+Vibes&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="logo - light.png" />
+</head>
+<body class="product-page">
+
+  <!-- HEADER -->
+  <header class="site-header py-3" id="siteHeader">
+    <div class="container-fluid px-4">
+      <div class="d-flex align-items-center justify-content-between gap-3">
+
+        <a href="Home.html" class="brand d-inline-flex flex-column text-decoration-none">
+          <span class="brand-top">DURABLE</span>
+          <span class="brand-bottom">FURNITURE</span>
+        </a>
+
+        <div class="header-search d-none d-md-flex align-items-stretch">
+          <div class="search-pill d-flex align-items-stretch">
+            <button class="btn btn-category dropdown-toggle" type="button" data-bs-toggle="dropdown"
+              aria-expanded="false" id="categoryBtn">
+              CATEGORY
+            </button>
+            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end category-menu">
+              <li><a class="dropdown-item category-item" href="#" data-value="SEATING">Seating</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="SLEEPING">Sleeping</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="STORAGE">Storage</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="DINING">Dining</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="OFFICE">Office</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="OUTDOOR">Outdoor</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="DECOR">Decor</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="LIGHTS">Lights</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="FOR_KIDS">For Kids</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="LUXURY">Luxury</a></li>
+            </ul>
+
+            <input class="form-control search-input" type="text" placeholder="" aria-label="Search" />
+
+            <button class="btn btn-search" type="button" aria-label="Search">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="header-actions d-flex align-items-center gap-3">
+          <a href="https://7316588.fs1.hubspotusercontent-na1.net/hubfs/7316588/2.%20WEBSITE%20CATALOGUES/Furniture%20Catalogue.pdf"
+            class="download d-none d-lg-flex align-items-center gap-2 text-decoration-none"
+            id="navDownload">
+            <i class="bi bi-download"></i>
+            <span class="download-text">
+              <span class="d-block">DOWNLOAD</span>
+              <span class="d-block">CATELOG</span>
+            </span>
+          </a>
+
+          <a href="Login.html" class="icon-btn" aria-label="Account"><i class="bi bi-person"></i></a>
+          <a href="Wishlist.html" class="icon-btn" aria-label="Wishlist">
+            <i class="bi bi-heart"></i>
+            <span class="icon-badge" data-wishlist-count hidden>0</span>
+          </a>
+          <a href="Shopping_Cart.html" class="icon-btn" aria-label="Cart">
+            <i class="bi bi-cart"></i>
+            <span class="icon-badge" data-cart-count hidden>0</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="d-md-none mt-3">
+        <div class="search-pill d-flex align-items-stretch w-100">
+          <button class="btn btn-category dropdown-toggle" type="button" data-bs-toggle="dropdown"
+            aria-expanded="false" id="categoryBtnMobile">
+            CATEGORY
+          </button>
+          <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end category-menu">
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="SEATING">Seating</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="SLEEPING">Sleeping</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="STORAGE">Storage</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="DINING">Dining</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="OFFICE">Office</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="OUTDOOR">Outdoor</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="DECOR">Decor</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="LIGHTS">Lights</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="FOR_KIDS">For Kids</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="LUXURY">Luxury</a></li>
+          </ul>
+
+          <input class="form-control search-input" type="text" placeholder="" aria-label="Search" />
+
+          <button class="btn btn-search" type="button" aria-label="Search">
+            <i class="bi bi-search"></i>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="product-page-main">
+    <section class="container product-breadcrumb-wrap">
+      <nav class="df-breadcrumb" aria-label="Breadcrumb">
+        <a href="Home.html" class="crumb">Home</a>
+        <span class="sep">›</span>
+        <a href="Seating.html" class="crumb" id="crumbPrev">Seating</a>
+        <span class="sep">›</span>
+        <a href="#" class="crumb" id="crumbCat">Sofa Sets</a>
+        <span class="sep">›</span>
+        <span class="crumb current" id="crumbName">Product</span>
+      </nav>
+    </section>
+
+    <section class="container product-top">
+      <div class="row g-4 align-items-start">
+        <div class="col-12 col-lg-6">
+          <div class="product-media-grid">
+            <div class="thumb-col" aria-label="Product thumbnails">
+              <button class="thumb-btn is-active" type="button" data-i="0">
+                <img src="assets/placeholder.jpg" alt="Thumbnail 1">
+              </button>
+              <button class="thumb-btn" type="button" data-i="1">
+                <img src="assets/placeholder.jpg" alt="Thumbnail 2">
+              </button>
+              <button class="thumb-btn" type="button" data-i="2">
+                <img src="assets/placeholder.jpg" alt="Thumbnail 3">
+              </button>
+              <button class="thumb-btn" type="button" data-i="3">
+                <img src="assets/placeholder.jpg" alt="Thumbnail 4">
+              </button>
+
+              <button class="thumb-next" type="button" aria-label="Next thumbnails" id="thumbNext">
+                <i class="bi bi-chevron-down"></i>
+              </button>
+            </div>
+
+            <div class="main-img-wrap" id="mainImgWrap">
+              <div class="sale-tag" id="saleTag">Sale 50%</div>
+              <img id="mainImg" src="assets/placeholder.jpg" alt="Product image">
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-6">
+          <div class="product-info">
+            <h1 class="product-title" id="productTitle">Sofa Name. Lorem ipsum dolor sit amet</h1>
+
+            <div class="product-meta">
+              <div>SKU: <span id="productSku">3307001006</span></div>
+              <div>Brand: <span id="productBrand">Interwood</span></div>
+            </div>
+
+            <div class="product-price-row">
+              <span class="p-old" id="productOld">Rs. 30,250</span>
+              <span class="p-new" id="productPrice">Rs. 30,250</span>
+            </div>
+
+            <div class="product-size">
+              <div class="size-label">Size: <span id="sizeLabel">Queen Size</span></div>
+              <div class="size-pills" role="group" aria-label="Select size">
+                <button type="button" class="size-pill is-active" data-size="Queen Size">Queen Size</button>
+                <button type="button" class="size-pill" data-size="King Size">King Size</button>
+              </div>
+            </div>
+
+            <div class="product-actions">
+              <div class="qty-stepper" aria-label="Quantity selector">
+                <button type="button" class="qty-btn" id="qtyMinus" aria-label="Decrease quantity">−</button>
+                <span class="qty-val" id="qtyVal">1</span>
+                <button type="button" class="qty-btn" id="qtyPlus" aria-label="Increase quantity">+</button>
+              </div>
+
+              <button type="button" class="btn-addcart" id="addToCartBtn">ADD TO CART</button>
+
+              <button type="button" class="btn-heart" id="addToWishlistBtn" aria-label="Add to wishlist">
+                <i class="bi bi-heart"></i>
+              </button>
+            </div>
+
+            <button type="button" class="btn-quickcheckout" id="quickCheckoutBtn">QUICK CHECKOUT</button>
+
+            <button type="button" class="btn-compare" id="compareBtn" onclick="document.location='Compare.html'">COMPARE</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container product-tabs">
+      <div class="tab-strip" role="tablist" aria-label="Product details tabs">
+        <button class="tab-btn is-active" type="button" data-tab="desc" role="tab" aria-selected="true">Description</button>
+        <button class="tab-btn" type="button" data-tab="features" role="tab" aria-selected="false">Features</button>
+        <button class="tab-btn" type="button" data-tab="delivery" role="tab" aria-selected="false">Delivery Charges</button>
+        <button class="tab-btn" type="button" data-tab="shipping" role="tab" aria-selected="false">Shipping &amp; Returns</button>
+      </div>
+
+      <div class="tab-panel" id="tabPanel"></div>
+    </section>
+
+    <section class="container product-reviews" id="reviewsSection">
+      <h2 class="section-title">Customer Reviews</h2>
+
+      <div class="reviews-grid">
+        <div class="rating-summary">
+          <div class="avg" id="avgRating">4.3</div>
+          <div class="stars" id="avgStars" aria-label="Average rating">★★★★★</div>
+          <div class="based" id="basedOn">Based on 13 reviews</div>
+        </div>
+
+        <div class="rating-bars" id="ratingBars" aria-label="Rating distribution"></div>
+
+        <div class="write-review">
+          <button type="button" class="btn-write" id="writeReviewBtn">Write a review</button>
+        </div>
+      </div>
+
+      <div class="review-list" id="reviewList"></div>
+    </section>
+
+    <section class="container product-recs">
+      <h2 class="section-title">Product Recommendations</h2>
+
+      <div class="recs-wrap">
+        <button class="recs-nav recs-prev" type="button" id="recsPrev" aria-label="Previous recommendations">
+          <i class="bi bi-chevron-left"></i>
+        </button>
+
+        <div class="recs-viewport" id="recsViewport">
+          <div class="recs-track" id="recsTrack"></div>
+        </div>
+
+        <button class="recs-nav recs-next" type="button" id="recsNext" aria-label="Next recommendations">
+          <i class="bi bi-chevron-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <section class="container product-services">
+      <div class="row g-3 text-center">
+        <div class="col-6 col-lg-3">
+          <div class="svc-ico"><i class="bi bi-truck"></i></div>
+          <div class="svc-title">Doorstep Delivery</div>
+          <div class="svc-text">Receive purchases at your doorstep in all major cities in Pakistan</div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="svc-ico"><i class="bi bi-clock-history"></i></div>
+          <div class="svc-title">After Sale Support</div>
+          <div class="svc-text">Long-term after sales service</div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="svc-ico"><i class="bi bi-box-seam"></i></div>
+          <div class="svc-title">International Standard</div>
+          <div class="svc-text">Created locally and adhere to global manufacturing standards</div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="svc-ico"><i class="bi bi-tools"></i></div>
+          <div class="svc-title">Assembly Assistance</div>
+          <div class="svc-text">Our team helps you assemble products at your location</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-logo">
+          <div class="footer-logo__pill" aria-label="Durable Furniture logo"></div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-head">EXPLORE</div>
+          <a class="footer-link" href="Home.html">Home</a>
+          <a class="footer-link" href="#shop_now">Shop</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-head">CUSTOMER CARE</div>
+          <a class="footer-link" href="Contact_Us.html">Contact Us</a>
+          <a class="footer-link" href="Terms_of_Service.html">Terms of Service</a>
+          <a class="footer-link" href="Refund_Policy.html">Refund Policy</a>
+          <a class="footer-link" href="About_Us.html">About Us</a>
+          <a class="footer-link" href="FAQs.html">FAQs</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-head">OUR CATALOGUES</div>
+
+          <a class="footer-link"
+            href="https://www.ikea.com/in/en/files/pdf/63/2f/632f6a1b/outdoor_catalogue.pdf"
+            download="Outdoor_Catalogue.pdf" target="_blank" rel="noopener">
+            Outdoor Catalogue
+          </a>
+
+          <a class="footer-link"
+            href="https://cdn.shopify.com/s/files/1/0429/7654/2881/files/Habitt_Works_Catalogue-min.pdf?v=1706016446"
+            download="Works_Catalogue.pdf" target="_blank" rel="noopener">
+            Works Catalogue
+          </a>
+
+          <a class="footer-link"
+            href="https://cdn.shopify.com/s/files/1/0429/7654/2881/files/Kitchen_Catalogue-min.pdf?v=1706016446"
+            download="Kitchen_Catalogue.pdf" target="_blank" rel="noopener">
+            Kitchen Catalogue
+          </a>
+        </div>
+
+        <div class="footer-col footer-wide">
+          <div class="footer-mini">
+            RECEIVE OUR NEWSLETTER AND DISCOVER OUR STORIES, COLLECTIONS AND SURPRISES.
+          </div>
+
+          <form class="footer-news" onsubmit="event.preventDefault();">
+            <input class="footer-news__input" type="email" placeholder="ENTER YOUR EMAIL*" required />
+            <button class="footer-news__btn" type="submit">SUBSCRIBE</button>
+          </form>
+
+          <div class="footer-mini mt-3">FOLLOW US</div>
+          <div class="footer-socials" aria-label="Social links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Playfair+Display:ital,wght@0,500;1,500&family=Allura&family=Cinzel:wght@600;700&family=Great+Vibes&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&display=swap" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="logo - light.png" />
+</head>
+<body class="faqs-page">
+    <!-- HEADER -->
+    <header class="site-header py-3" id="siteHeader">
+        <div class="container-fluid px-4">
+            <div class="d-flex align-items-center justify-content-between gap-3">
+
+                <a href="Home.html" class="brand d-inline-flex flex-column text-decoration-none">
+                    <span class="brand-top">DURABLE</span>
+                    <span class="brand-bottom">FURNITURE</span>
+                </a>
+
+                <div class="header-search d-none d-md-flex align-items-stretch">
+                    <div class="search-pill d-flex align-items-stretch">
+                        <button class="btn btn-category dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                            aria-expanded="false" id="categoryBtn">
+                            CATEGORY
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end category-menu">
+                            <li><a class="dropdown-item category-item" href="#" data-value="SEATING">Seating</a></li>
+                            <li><a class="dropdown-item category-item" href="#" data-value="SLEEPING">Sleeping</a></li>
+                            <li><a class="dropdown-item category-item" href="#" data-value="STORAGE">Storage</a></li>
+                            <li><a class="dropdown-item category-item" href="#" data-value="DINING">Dining</a></li>
+                            <li><a class="dropdown-item category-item" href="#" data-value="OFFICE">Office</a></li>
+                            <li><a class="dropdown-item category-item" href="#" data-value="OUTDOOR">Outdoor</a></li>
+                            <li><a class="dropdown-item category-item" href="#" data-value="DECOR">Decor</a></li>
+                            <li><a class="dropdown-item category-item" href="#" data-value="LIGHTS">Lights</a></li>
+                            <li><a class="dropdown-item category-item" href="#" data-value="FOR_KIDS">For Kids</a></li>
+                            <li><a class="dropdown-item category-item" href="#" data-value="LUXURY">Luxury</a></li>
+                        </ul>
+
+                        <input class="form-control search-input" type="text" placeholder="" aria-label="Search" />
+
+                        <button class="btn btn-search" type="button" aria-label="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="header-actions d-flex align-items-center gap-3">
+                    <a href="https://7316588.fs1.hubspotusercontent-na1.net/hubfs/7316588/2.%20WEBSITE%20CATALOGUES/Furniture%20Catalogue.pdf"
+                        class="download d-none d-lg-flex align-items-center gap-2 text-decoration-none"
+                        id="navDownload">
+                        <i class="bi bi-download"></i>
+                        <span class="download-text">
+                            <span class="d-block">DOWNLOAD</span>
+                            <span class="d-block">CATELOG</span>
+                        </span>
+                    </a>
+
+                    <a href="Login.html" class="icon-btn" aria-label="Account"><i class="bi bi-person"></i></a>
+                    <a href="Wishlist.html" class="icon-btn" aria-label="Wishlist"><i class="bi bi-heart"></i></a>
+                    <a href="Shopping_Cart.html" class="icon-btn" aria-label="Cart"><i class="bi bi-cart"></i></a>
+                </div>
+            </div>
+
+            <div class="d-md-none mt-3">
+                <div class="search-pill d-flex align-items-stretch w-100">
+                    <button class="btn btn-category dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false" id="categoryBtnMobile">
+                        CATEGORY
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end category-menu">
+                        <li><a class="dropdown-item category-item" href="#" data-target="mobile"
+                                data-value="SEATING">Seating</a>
+                        </li>
+                        <li><a class="dropdown-item category-item" href="#" data-target="mobile"
+                                data-value="SLEEPING">Sleeping</a>
+                        </li>
+                        <li><a class="dropdown-item category-item" href="#" data-target="mobile"
+                                data-value="STORAGE">Storage</a>
+                        </li>
+                        <li><a class="dropdown-item category-item" href="#" data-target="mobile"
+                                data-value="DINING">Dining</a></li>
+                        <li><a class="dropdown-item category-item" href="#" data-target="mobile"
+                                data-value="OFFICE">Office</a></li>
+                        <li><a class="dropdown-item category-item" href="#" data-target="mobile"
+                                data-value="OUTDOOR">Outdoor</a>
+                        </li>
+                        <li><a class="dropdown-item category-item" href="#" data-target="mobile"
+                                data-value="DECOR">Decor</a></li>
+                        <li><a class="dropdown-item category-item" href="#" data-target="mobile"
+                                data-value="LIGHTS">Lights</a></li>
+                        <li><a class="dropdown-item category-item" href="#" data-target="mobile"
+                                data-value="FOR_KIDS">For Kids</a>
+                        </li>
+                        <li><a class="dropdown-item category-item" href="#" data-target="mobile"
+                                data-value="LUXURY">Luxury</a></li>
+                    </ul>
+
+                    <input class="form-control search-input" type="text" placeholder="" aria-label="Search" />
+
+                    <button class="btn btn-search" type="button" aria-label="Search">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- FAQS MAIN -->
+    <main class="faqs-shell" id="faqsMain">
+        <div class="container-fluid px-4">
+            <!-- Banner -->
+            <section class="faqs-hero" aria-label="FAQs hero banner">
+                <div class="faqs-hero__bg" aria-hidden="true"></div>
+                <h1 class="faqs-hero__title">FAQS</h1>
+            </section>
+
+            <!-- Accordion -->
+            <section class="faqs-center">
+                <div class="faqs-accordion-wrap">
+                    <div class="accordion faqs-accordion" id="faqsAccordion">
+
+                        <!-- 1 (open by default) -->
+                        <div class="accordion-item faqs-item">
+                            <h2 class="accordion-header" id="q1">
+                                <button class="accordion-button faqs-q" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#a1" aria-expanded="true" aria-controls="a1">
+                                    <i class="bi bi-chevron-up faqs-chevron" aria-hidden="true"></i>
+                                    <span>How long will it take to deliver my order?</span>
+                                </button>
+                            </h2>
+                            <div id="a1" class="accordion-collapse collapse show" aria-labelledby="q1"
+                                data-bs-parent="#faqsAccordion">
+                                <div class="accordion-body faqs-a">
+                                    Delivery of product depends on the weight of the package and the
+                                    customer location. We estimate a 7-21 days for most products.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2 -->
+                        <div class="accordion-item faqs-item">
+                            <h2 class="accordion-header" id="q2">
+                                <button class="accordion-button collapsed faqs-q" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#a2" aria-expanded="false"
+                                    aria-controls="a2">
+                                    <i class="bi bi-chevron-up faqs-chevron" aria-hidden="true"></i>
+                                    <span>Do you offer fully customized furniture?</span>
+                                </button>
+                            </h2>
+                            <div id="a2" class="accordion-collapse collapse" aria-labelledby="q2"
+                                data-bs-parent="#faqsAccordion">
+                                <div class="accordion-body faqs-a">
+                                    Yes. We can customize size, finish, upholstery, hardware, and layout depending on
+                                    the product and feasibility.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3 -->
+                        <div class="accordion-item faqs-item">
+                            <h2 class="accordion-header" id="q3">
+                                <button class="accordion-button collapsed faqs-q" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#a3" aria-expanded="false"
+                                    aria-controls="a3">
+                                    <i class="bi bi-chevron-up faqs-chevron" aria-hidden="true"></i>
+                                    <span>What is the delivery time for custom orders?</span>
+                                </button>
+                            </h2>
+                            <div id="a3" class="accordion-collapse collapse" aria-labelledby="q3"
+                                data-bs-parent="#faqsAccordion">
+                                <div class="accordion-body faqs-a">
+                                    Custom orders typically take longer than ready items due to production time. We’ll
+                                    confirm an ETA when the design is finalized.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4 -->
+                        <div class="accordion-item faqs-item">
+                            <h2 class="accordion-header" id="q4">
+                                <button class="accordion-button collapsed faqs-q" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#a4" aria-expanded="false"
+                                    aria-controls="a4">
+                                    <i class="bi bi-chevron-up faqs-chevron" aria-hidden="true"></i>
+                                    <span>Can I visit your workshop before placing an order?</span>
+                                </button>
+                            </h2>
+                            <div id="a4" class="accordion-collapse collapse" aria-labelledby="q4"
+                                data-bs-parent="#faqsAccordion">
+                                <div class="accordion-body faqs-a">
+                                    Yes, visits are available by appointment so we can guide you properly and show
+                                    ongoing work and materials.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 5 -->
+                        <div class="accordion-item faqs-item">
+                            <h2 class="accordion-header" id="q5">
+                                <button class="accordion-button collapsed faqs-q" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#a5" aria-expanded="false"
+                                    aria-controls="a5">
+                                    <i class="bi bi-chevron-up faqs-chevron" aria-hidden="true"></i>
+                                    <span>What materials do you use in your furniture?</span>
+                                </button>
+                            </h2>
+                            <div id="a5" class="accordion-collapse collapse" aria-labelledby="q5"
+                                data-bs-parent="#faqsAccordion">
+                                <div class="accordion-body faqs-a">
+                                    We use quality hardwoods/engineered woods, durable foams, premium fabrics, and
+                                    reliable hardware suited to each product category.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 6 -->
+                        <div class="accordion-item faqs-item">
+                            <h2 class="accordion-header" id="q6">
+                                <button class="accordion-button collapsed faqs-q" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#a6" aria-expanded="false"
+                                    aria-controls="a6">
+                                    <i class="bi bi-chevron-up faqs-chevron" aria-hidden="true"></i>
+                                    <span>Do you provide furniture renovation or repair services?</span>
+                                </button>
+                            </h2>
+                            <div id="a6" class="accordion-collapse collapse" aria-labelledby="q6"
+                                data-bs-parent="#faqsAccordion">
+                                <div class="accordion-body faqs-a">
+                                    Yes. We offer restoration, reupholstery, refinishing, and structural repairs,
+                                    depending on the item’s condition.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 7 -->
+                        <div class="accordion-item faqs-item">
+                            <h2 class="accordion-header" id="q7">
+                                <button class="accordion-button collapsed faqs-q" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#a7" aria-expanded="false"
+                                    aria-controls="a7">
+                                    <i class="bi bi-chevron-up faqs-chevron" aria-hidden="true"></i>
+                                    <span>Is there a warranty on the furniture?</span>
+                                </button>
+                            </h2>
+                            <div id="a7" class="accordion-collapse collapse" aria-labelledby="q7"
+                                data-bs-parent="#faqsAccordion">
+                                <div class="accordion-body faqs-a">
+                                    Yes. Warranty coverage depends on product type and materials. We’ll share the exact
+                                    warranty terms at purchase.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 8 -->
+                        <div class="accordion-item faqs-item">
+                            <h2 class="accordion-header" id="q8">
+                                <button class="accordion-button collapsed faqs-q" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#a8" aria-expanded="false"
+                                    aria-controls="a8">
+                                    <i class="bi bi-chevron-up faqs-chevron" aria-hidden="true"></i>
+                                    <span>Do you require advance payment?</span>
+                                </button>
+                            </h2>
+                            <div id="a8" class="accordion-collapse collapse" aria-labelledby="q8"
+                                data-bs-parent="#faqsAccordion">
+                                <div class="accordion-body faqs-a">
+                                    For custom orders, an advance is usually required to begin production. For ready
+                                    items, payment options may vary.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 9 -->
+                        <div class="accordion-item faqs-item">
+                            <h2 class="accordion-header" id="q9">
+                                <button class="accordion-button collapsed faqs-q" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#a9" aria-expanded="false"
+                                    aria-controls="a9">
+                                    <i class="bi bi-chevron-up faqs-chevron" aria-hidden="true"></i>
+                                    <span>Can I request a quote for a custom design?</span>
+                                </button>
+                            </h2>
+                            <div id="a9" class="accordion-collapse collapse" aria-labelledby="q9"
+                                data-bs-parent="#faqsAccordion">
+                                <div class="accordion-body faqs-a">
+                                    Yes. Share your dimensions, inspiration, materials, and finish preferences, and
+                                    we’ll provide a quote after review.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Links under accordion -->
+                <div class="faqs-links">
+                    <a class="faqs-link" href="Home.html#shop_now">CONTINUE SHOPPING</a>
+                    <a class="faqs-link" href="Home.html">HOME</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div class="footer-logo">
+                    <div class="footer-logo__pill" aria-label="Durable Furniture logo"></div>
+                </div>
+
+                <div class="footer-col">
+                    <div class="footer-head">EXPLORE</div>
+                    <a class="footer-link" href="Home.html">Home</a>
+                    <a class="footer-link" href="Home.html#shop_now">Shop</a>
+                </div>
+
+                <div class="footer-col">
+                    <div class="footer-head">CUSTOMER CARE</div>
+                    <a class="footer-link" href="Contact_Us.html">Contact Us</a>
+                    <a class="footer-link" href="Terms_of_Service.html">Terms of Service</a>
+                    <a class="footer-link" href="Refund_Policy.html">Refund Policy</a>
+                    <a class="footer-link" href="About_Us.html">About Us</a>
+                    <a class="footer-link" href="FAQs.html">FAQs</a>
+                </div>
+
+                <div class="footer-col">
+                    <div class="footer-head">OUR CATALOGUES</div>
+
+                    <a class="footer-link"
+                        href="https://www.ikea.com/in/en/files/pdf/63/2f/632f6a1b/outdoor_catalogue.pdf"
+                        download="Outdoor_Catalogue.pdf" target="_blank" rel="noopener">
+                        Outdoor Catalogue
+                    </a>
+
+                    <a class="footer-link"
+                        href="https://cdn.shopify.com/s/files/1/0429/7654/2881/files/Habitt_Works_Catalogue-min.pdf?v=1706016446"
+                        download="Works_Catalogue.pdf" target="_blank" rel="noopener">
+                        Works Catalogue
+                    </a>
+
+                    <a class="footer-link"
+                        href="https://cdn.shopify.com/s/files/1/0429/7654/2881/files/Kitchen_Catalogue-min.pdf?v=1706016446"
+                        download="Kitchen_Catalogue.pdf" target="_blank" rel="noopener">
+                        Kitchen Catalogue
+                    </a>
+                </div>
+
+
+                <div class="footer-col footer-wide">
+                    <div class="footer-mini">
+                        RECEIVE OUR NEWSLETTER AND DISCOVER OUR STORIES, COLLECTIONS AND SURPRISES.
+                    </div>
+
+                    <form class="footer-news" onsubmit="event.preventDefault();">
+                        <input class="footer-news__input" type="email" placeholder="ENTER YOUR EMAIL*" required />
+                        <button class="footer-news__btn" type="submit">SUBSCRIBE</button>
+                    </form>
+
+                    <div class="footer-mini mt-3">FOLLOW US</div>
+                    <div class="footer-socials" aria-label="Social links">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

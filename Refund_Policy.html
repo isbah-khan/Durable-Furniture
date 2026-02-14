@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refund Policy</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Playfair+Display:ital,wght@0,500;1,500&family=Allura&family=Cinzel:wght@600;700&family=Great+Vibes&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&display=swap" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="logo - light.png" />
+</head>
+<body class="policy-page refund-page">
+
+  <!-- HEADER -->
+  <header class="site-header py-3" id="siteHeader">
+    <div class="container-fluid px-4">
+      <div class="d-flex align-items-center justify-content-between gap-3">
+
+        <a href="Home.html" class="brand d-inline-flex flex-column text-decoration-none">
+          <span class="brand-top">DURABLE</span>
+          <span class="brand-bottom">FURNITURE</span>
+        </a>
+
+        <div class="header-search d-none d-md-flex align-items-stretch">
+          <div class="search-pill d-flex align-items-stretch">
+            <button class="btn btn-category dropdown-toggle" type="button" data-bs-toggle="dropdown"
+              aria-expanded="false" id="categoryBtn">
+              CATEGORY
+            </button>
+            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end category-menu">
+              <li><a class="dropdown-item category-item" href="#" data-value="SEATING">Seating</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="SLEEPING">Sleeping</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="STORAGE">Storage</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="DINING">Dining</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="OFFICE">Office</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="OUTDOOR">Outdoor</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="DECOR">Decor</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="LIGHTS">Lights</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="FOR_KIDS">For Kids</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="LUXURY">Luxury</a></li>
+            </ul>
+
+            <input class="form-control search-input" type="text" placeholder="" aria-label="Search" />
+
+            <button class="btn btn-search" type="button" aria-label="Search">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="header-actions d-flex align-items-center gap-3">
+          <a href="https://7316588.fs1.hubspotusercontent-na1.net/hubfs/7316588/2.%20WEBSITE%20CATALOGUES/Furniture%20Catalogue.pdf"
+            class="download d-none d-lg-flex align-items-center gap-2 text-decoration-none" id="navDownload">
+            <i class="bi bi-download"></i>
+            <span class="download-text">
+              <span class="d-block">DOWNLOAD</span>
+              <span class="d-block">CATELOG</span>
+            </span>
+          </a>
+
+          <a href="Login.html" class="icon-btn" aria-label="Account"><i class="bi bi-person"></i></a>
+          <a href="Wishlist.html" class="icon-btn" aria-label="Wishlist"><i class="bi bi-heart"></i></a>
+          <a href="Shopping_Cart.html" class="icon-btn" aria-label="Cart"><i class="bi bi-cart"></i></a>
+        </div>
+      </div>
+
+      <div class="d-md-none mt-3">
+        <div class="search-pill d-flex align-items-stretch w-100">
+          <button class="btn btn-category dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"
+            id="categoryBtnMobile">
+            CATEGORY
+          </button>
+          <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end category-menu">
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="SEATING">Seating</a>
+            </li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="SLEEPING">Sleeping</a>
+            </li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="STORAGE">Storage</a>
+            </li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="DINING">Dining</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="OFFICE">Office</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="OUTDOOR">Outdoor</a>
+            </li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="DECOR">Decor</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="LIGHTS">Lights</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="FOR_KIDS">For Kids</a>
+            </li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="LUXURY">Luxury</a></li>
+          </ul>
+
+          <input class="form-control search-input" type="text" placeholder="" aria-label="Search" />
+
+          <button class="btn btn-search" type="button" aria-label="Search">
+            <i class="bi bi-search"></i>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="policy-shell">
+    <div class="container-fluid px-4">
+
+      <!-- HERO -->
+      <section class="policy-hero"
+        style="--policy-hero-img:url('');">
+        <div class="policy-hero__bg" aria-hidden="true"></div>
+        <h1 class="policy-hero__title">REFUND POLICY</h1>
+      </section>
+
+      <section class="policy-content">
+        <div class="container policy-narrow">
+
+          <h2 class="refund-h2">Hassle-Free Returns &amp; Refunds</h2>
+          <p class="refund-sub">
+            We want you to be completely satisfied with your purchase. If you're not happy with your furniture, we offer a simple
+            7-day return policy with full refund guarantee.
+          </p>
+
+          <!-- 3 ICONS -->
+          <div class="row g-4 justify-content-center refund-icons">
+            <div class="col-12 col-md-4">
+              <div class="refund-icon-card">
+                <div class="refund-icon"><i class="bi bi-clock"></i></div>
+                <div class="refund-icon-title">7-Day Window</div>
+                <div class="refund-icon-text">Return items within 7 days of delivery for full refund</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="refund-icon-card">
+                <div class="refund-icon"><i class="bi bi-arrow-counterclockwise"></i></div>
+                <div class="refund-icon-title">Easy Process</div>
+                <div class="refund-icon-text">Simple 4-step return process with full support</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="refund-icon-card">
+                <div class="refund-icon"><i class="bi bi-check2-circle"></i></div>
+                <div class="refund-icon-title">Full Refund</div>
+                <div class="refund-icon-text">100% refund for eligible returns within 5–7 business days</div>
+              </div>
+            </div>
+          </div>
+
+          <h2 class="refund-h3">How to Return Your Item</h2>
+
+          <!-- 4 STEPS -->
+          <div class="row g-4 refund-steps">
+            <div class="col-12 col-md-3">
+              <div class="refund-step">
+                <div class="refund-step-num">1</div>
+                <div class="refund-step-ico"><i class="bi bi-telephone"></i></div>
+                <div class="refund-step-title">Contact Us</div>
+                <div class="refund-step-text">Reach out within 7 days of delivery via phone or email</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-3">
+              <div class="refund-step">
+                <div class="refund-step-num">2</div>
+                <div class="refund-step-ico"><i class="bi bi-patch-check"></i></div>
+                <div class="refund-step-title">Return Authorization</div>
+                <div class="refund-step-text">We'll provide a return authorization number and instructions</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-3">
+              <div class="refund-step">
+                <div class="refund-step-num">3</div>
+                <div class="refund-step-ico"><i class="bi bi-box-seam"></i></div>
+                <div class="refund-step-title">Package &amp; Ship</div>
+                <div class="refund-step-text">Pack the item in original packaging and ship back to us</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-3">
+              <div class="refund-step">
+                <div class="refund-step-num">4</div>
+                <div class="refund-step-ico"><i class="bi bi-clock-history"></i></div>
+                <div class="refund-step-title">Inspection &amp; Refund</div>
+                <div class="refund-step-text">We inspect the item and process your refund within 5–7 business days</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ELIGIBILITY BOXES -->
+          <div class="row g-4 mt-3">
+            <div class="col-12 col-lg-6">
+              <div class="refund-box refund-box--good">
+                <div class="refund-box-title"><i class="bi bi-check-circle"></i> Eligible for Return</div>
+                <ul class="refund-list">
+                  <li>Item must be in original condition with all tags and packaging</li>
+                  <li>No signs of wear, damage, or alteration</li>
+                  <li>All accessories and parts must be included</li>
+                  <li>Item must not have been assembled (for furniture requiring assembly)</li>
+                  <li>Custom or personalized items are not eligible for return</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-12 col-lg-6">
+              <div class="refund-box refund-box--bad">
+                <div class="refund-box-title"><i class="bi bi-exclamation-circle"></i> Not Eligible for Return</div>
+                <ul class="refund-list">
+                  <li>Custom-made or personalized furniture</li>
+                  <li>Items damaged due to misuse or normal wear</li>
+                  <li>Mattresses and bedding (for hygiene reasons)</li>
+                  <li>Items returned after 7 days of delivery</li>
+                  <li>Items without original packaging or tags</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- TIMELINE -->
+          <h2 class="refund-h3 mt-4">Refund Timeline</h2>
+          <div class="row g-4 justify-content-center refund-timeline">
+            <div class="col-12 col-md-4">
+              <div class="timeline-pill">
+                <div class="timeline-badge">1–2</div>
+                <div class="timeline-title">Days</div>
+                <div class="timeline-sub">Item inspection after we receive it</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="timeline-pill">
+                <div class="timeline-badge">3–5</div>
+                <div class="timeline-title">Days</div>
+                <div class="timeline-sub">Refund processing time</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="timeline-pill">
+                <div class="timeline-badge">5–7</div>
+                <div class="timeline-title">Days</div>
+                <div class="timeline-sub">Money back in your account</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- IMPORTANT NOTES -->
+          <div class="refund-notes mt-4">
+            <div class="refund-notes-title"><i class="bi bi-exclamation-triangle"></i> Important Notes</div>
+            <ul class="refund-notes-list">
+              <li>Return shipping costs are borne by the customer unless the item was damaged or defective</li>
+              <li>Refunds will be processed to the original payment method</li>
+              <li>For Cash on Delivery orders, refunds will be processed via bank transfer</li>
+              <li>Custom furniture orders require 50% cancellation fee if cancelled after production starts</li>
+              <li>Installation charges are non-refundable</li>
+            </ul>
+          </div>
+
+          <!-- HELP BANNER -->
+          <div class="refund-help mt-4">
+            <div class="refund-help-title">Need Help with Returns?</div>
+            <div class="refund-help-sub">Our customer support team is ready to assist you with your return or refund request.</div>
+            <div class="refund-help-row">
+              <span><i class="bi bi-telephone"></i> +92 300 1234567</span>
+              <span><i class="bi bi-envelope"></i> returns@durablefurniture.com</span>
+            </div>
+          </div>
+
+          <!-- Bottom links -->
+          <div class="policy-links">
+            <a class="policy-link" href="Home.html#shop_now">CONTINUE SHOPPING</a>
+            <a class="policy-pill" href="FAQs.html">FAQs</a>
+            <a class="policy-link" href="Home.html">HOME</a>
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-logo">
+          <div class="footer-logo__pill" aria-label="Durable Furniture logo"></div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-head">EXPLORE</div>
+          <a class="footer-link" href="Home.html">Home</a>
+          <a class="footer-link" href="#shop_now">Shop</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-head">CUSTOMER CARE</div>
+          <a class="footer-link" href="Contact_Us.html">Contact Us</a>
+          <a class="footer-link" href="Terms_of_Service.html">Terms of Service</a>
+          <a class="footer-link" href="Refund_Policy.html">Refund Policy</a>
+          <a class="footer-link" href="About_Us.html">About Us</a>
+          <a class="footer-link" href="FAQs.html">FAQs</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-head">OUR CATALOGUES</div>
+
+          <a class="footer-link" href="https://www.ikea.com/in/en/files/pdf/63/2f/632f6a1b/outdoor_catalogue.pdf"
+            download="Outdoor_Catalogue.pdf" target="_blank" rel="noopener">
+            Outdoor Catalogue
+          </a>
+
+          <a class="footer-link"
+            href="https://cdn.shopify.com/s/files/1/0429/7654/2881/files/Habitt_Works_Catalogue-min.pdf?v=1706016446"
+            download="Works_Catalogue.pdf" target="_blank" rel="noopener">
+            Works Catalogue
+          </a>
+
+          <a class="footer-link"
+            href="https://cdn.shopify.com/s/files/1/0429/7654/2881/files/Kitchen_Catalogue-min.pdf?v=1706016446"
+            download="Kitchen_Catalogue.pdf" target="_blank" rel="noopener">
+            Kitchen Catalogue
+          </a>
+        </div>
+
+        <div class="footer-col footer-wide">
+          <div class="footer-mini">
+            RECEIVE OUR NEWSLETTER AND DISCOVER OUR STORIES, COLLECTIONS AND SURPRISES.
+          </div>
+
+          <form class="footer-news" onsubmit="event.preventDefault();">
+            <input class="footer-news__input" type="email" placeholder="ENTER YOUR EMAIL*" required />
+            <button class="footer-news__btn" type="submit">SUBSCRIBE</button>
+          </form>
+
+          <div class="footer-mini mt-3">FOLLOW US</div>
+          <div class="footer-socials" aria-label="Social links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+    
+</body>
+</html>

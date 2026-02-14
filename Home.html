@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Durable Furniture - Home</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Playfair+Display:ital,wght@0,500;1,500&family=Allura&family=Cinzel:wght@600;700&family=Great+Vibes&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="logo - light.png" />
+</head>
+
+<body>
+<!-- Header -->
+  <!-- Top Bar -->
+  <header class="site-header py-3" id="siteHeader">
+    <div class="container-fluid px-4">
+      <div class="d-flex align-items-center justify-content-between gap-3">
+
+        <!-- Logo / Wordmark -->
+        <a href="Home.html" class="brand d-inline-flex flex-column text-decoration-none">
+          <span class="brand-top">DURABLE</span>
+          <span class="brand-bottom">FURNITURE</span>
+        </a>
+
+        <!-- Search (center) -->
+        <div class="header-search d-none d-md-flex align-items-stretch">
+          <div class="search-pill d-flex align-items-stretch">
+            <button class="btn btn-category dropdown-toggle" type="button" data-bs-toggle="dropdown"
+              aria-expanded="false" id="categoryBtn">
+              CATEGORY
+            </button>
+            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end category-menu">
+              <li><a class="dropdown-item category-item" href="#" data-value="SEATING">Seating</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="SLEEPING">Sleeping</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="STORAGE">Storage</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="DINING">Dining</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="OFFICE">Office</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="OUTDOOR">Outdoor</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="DECOR">Decor</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="LIGHTS">Lights</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="FOR_KIDS">For Kids</a></li>
+              <li><a class="dropdown-item category-item" href="#" data-value="LUXURY">Luxury</a></li>
+            </ul>
+
+            <input class="form-control search-input" type="text" placeholder="" aria-label="Search" />
+
+            <button class="btn btn-search" type="button" aria-label="Search">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Icons -->
+        <div class="header-actions d-flex align-items-center gap-3">
+          <a href="https://7316588.fs1.hubspotusercontent-na1.net/hubfs/7316588/2.%20WEBSITE%20CATALOGUES/Furniture%20Catalogue.pdf"
+            class="download d-none d-lg-flex align-items-center gap-2 text-decoration-none" id="navDownload">
+            <i class="bi bi-download"></i>
+            <span class="download-text">
+              <span class="d-block">DOWNLOAD</span>
+              <span class="d-block">CATELOG</span>
+            </span>
+          </a>
+
+          <a href="Login.html" class="icon-btn" aria-label="Account"><i class="bi bi-person"></i></a>
+          <a href="Wishlist.html" class="icon-btn" aria-label="Wishlist"><i class="bi bi-heart"></i></a>
+          <a href="Shopping_Cart.html" class="icon-btn" aria-label="Cart"><i class="bi bi-cart"></i></a>
+        </div>
+      </div>
+
+      <!-- Mobile Search (below row) -->
+      <div class="d-md-none mt-3">
+        <div class="search-pill d-flex align-items-stretch w-100">
+          <button class="btn btn-category dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"
+            id="categoryBtnMobile">
+            CATEGORY
+          </button>
+          <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end category-menu">
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="SEATING">Seating</a>
+            </li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="SLEEPING">Sleeping</a>
+            </li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="STORAGE">Storage</a>
+            </li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="DINING">Dining</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="OFFICE">Office</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="OUTDOOR">Outdoor</a>
+            </li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="DECOR">Decor</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="LIGHTS">Lights</a></li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="FOR_KIDS">For Kids</a>
+            </li>
+            <li><a class="dropdown-item category-item" href="#" data-target="mobile" data-value="LUXURY">Luxury</a></li>
+          </ul>
+
+          <input class="form-control search-input" type="text" placeholder="" aria-label="Search" />
+
+          <button class="btn btn-search" type="button" aria-label="Search">
+            <i class="bi bi-search"></i>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main class="hero">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <!-- Replace with your video path -->
+      <source src="header.mp4" type="video/mp4" />
+    </video>
+
+    <div class="container">
+      <div class="hero-inner text-center">
+        <h1 class="hero-title">DURABLE FURNITURE</h1>
+        <p class="hero-subtitle mb-4">It's in the <i>name</i> &amp; the <i>craft</i>.</p>
+
+        <div class="d-flex justify-content-center gap-4 flex-wrap">
+          <a href="#book_now" class="cta-btn">Book Now</a>
+          <a href="#shop_now" class="cta-btn">Shop Now</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Brands Section -->
+  <section class="categories-section categories-section--brands">
+    <div class="container py-5">
+      <h2 class="section-title mb-4">SHOP BY BRAND</h2>
+
+      <div class="categories-grid">
+        <a href="Habitt.html" class="category-tile"
+          style="--tile-img:url('https://mir-s3-cdn-cf.behance.net/projects/404/ac8ea8159522825.Y3JvcCwxMzgwLDEwODAsMjYzLDA.jpg')">
+          <span class="tile-label">Habitt</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="Interwood.html" class="category-tile d1" style="--tile-img:url('assets/interwood.png')">
+          <span class="tile-label">Interwood</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="Durian.html" class="category-tile" style="--tile-img:url('assets/durian.png')">
+          <span class="tile-label">Durian</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="IKEA.html" class="category-tile d1" style="--tile-img:url('assets/ikea.png')">
+          <span class="tile-label">IKEA</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="ChenOne.html" class="category-tile" style="--tile-img:url('assets/chenone.png')">
+          <span class="tile-label">ChenOne</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a href="Dolce_Vita_Home.html" class="category-tile" style="--tile-img:url('assets/dvh.png')">
+          <span class="tile-label">Dolce Vita Home</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="Urban_Galleria.html" class="category-tile d1" style="--tile-img:url('assets/urbangg.png')">
+          <span class="tile-label">Urban Galleria</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="Poshish.html" class="category-tile" style="--tile-img:url('assets/poshish.png')">
+          <span class="tile-label">Poshish</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="ROCO.html" class="category-tile d1" style="--tile-img:url('assets/roco.png')">
+          <span class="tile-label">ROCO</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="Kalam_Kaar.html" class="category-tile" style="--tile-img:url('assets/kalam kaar.png')">
+          <span class="tile-label">Kalam Kaar</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Split Statement Section -->
+  <section class="split-statement">
+    <div class="container py-5">
+      <div class="split-card">
+        <!-- Replace --split-left-img with your image path -->
+        <div class="split-left" style="--split-left-img:url('assets/split_img.jpg')"></div>
+
+        <div class="split-right">
+          <h3 class="split-title">
+            The Same<br />
+            Experience &amp; Quality<br />
+            You Trust Online
+          </h3>
+
+          <a href="About_Us.html" class="split-cta" aria-label="Explore">
+            <span class="split-cta-icon">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Not Just Furniture -->
+  <section class="not-just-section">
+    <div class="container py-5">
+      <div class="sofa-stage">
+        <img class="sofa-img" src="Untitled design (1).png" alt="Leather Sofa" />
+
+        <div class="sofa-text-layer" aria-hidden="true">
+          <div class="sofa-headline">
+            <span class="sofa-word-not">NOT</span>
+            <span class="sofa-word-just">
+              <span class="sofa-j">J</span><span class="sofa-ust">ust</span>
+            </span>
+          </div>
+
+          <div class="sofa-furniture">Furniture</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Frames Gallery Section -->
+  <section class="frames-section">
+    <div class="container py-5">
+      <div class="frames-stage">
+        <div class="frames-grid">
+          <a href="#" class="hanger frame-small swing-right">
+            <span class="frame-label label-top">Lights</span>
+            <div class="hanger-photo">
+              <img src="assets/lights_small.jpg" alt="Placeholder" />
+            </div>
+            <img class="hanger-frame" src="assets/frame-small.png" alt="" />
+          </a>
+
+          <a href="#" class="hanger frame-tall swing-left">
+            <span class="frame-label label-bottom">Decor</span>
+            <div class="hanger-photo">
+              <img src="assets/decor_tall.jpg" alt="Placeholder" />
+            </div>
+            <img class="hanger-frame" src="assets/frame-tall.png" alt="" />
+          </a>
+
+          <a href="#" class="hanger frame-square swing-right">
+            <span class="frame-label label-top">Bedding</span>
+            <div class="hanger-photo">
+              <img src="assets/bed_square.jpg" alt="Placeholder" />
+            </div>
+            <img class="hanger-frame" src="assets/frame-square.png" alt="" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Section -->
+  <section class="categories-section categories-section--cats" id="shop_now">
+    <div class="container py-5">
+      <h2 class="section-title mb-4">CATEGORIES</h2>
+
+      <div class="categories-grid">
+        <a href="Seating.html" class="category-tile d1" style="--tile-img:url('assets/seating.jpg')">
+          <span class="tile-label">SEATING</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="Sleeping.html" class="category-tile" style="--tile-img:url('assets/sleeping.jpg')">
+          <span class="tile-label">SLEEPING</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="Storage.html" class="category-tile d1" style="--tile-img:url('assets/storage.jpg')">
+          <span class="tile-label">STORAGE</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="Dining.html" class="category-tile" style="--tile-img:url('assets/dinning.jpg')">
+          <span class="tile-label">DINING</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="Office.html" class="category-tile d1" style="--tile-img:url('assets/office.jpg')">
+          <span class="tile-label">OFFICE</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a href="Outdoor.html" class="category-tile d1" style="--tile-img:url('assets/outdoor.jpg')">
+          <span class="tile-label">OUTDOOR</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="Decor.html" class="category-tile" style="--tile-img:url('assets/decor.jpg')">
+          <span class="tile-label">DECOR</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="Lights.html" class="category-tile d1" style="--tile-img:url('assets/lighting.jpg')">
+          <span class="tile-label">LIGHTS</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="For_Kids.html" class="category-tile" style="--tile-img:url('assets/kids.jpg')">
+          <span class="tile-label">FOR KIDS</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="Luxury.html" class="category-tile d1" style="--tile-img:url('assets/luxury.jpg')">
+          <span class="tile-label">LUXURY</span><span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <!-- Promo Banner -->
+      <div class="promo-banner mt-5">
+        <div class="promo-inner"
+          style="--promo-img:url('https://evolveartisanal.com/wp-content/uploads/2021/07/1_The-Wooden-Rhapsody-Modern-Bedroom-Interior-Design.jpg')">
+          <div class="promo-text">
+            <div class="promo-line-1">Making your House</div>
+            <div class="promo-line-2">
+              <span class="promo-feel">feel like</span>
+              <span class="promo-home">Home</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Testimonials + Featured -->
+  <section class="testimonials-section py-5">
+    <div class="container">
+
+      <div class="t-titlebar">
+        <span class="t-title-line"></span>
+        <h2 class="t-title-text m-0">TESTIMONIALS</h2>
+        <span class="t-title-line"></span>
+      </div>
+
+      <div class="testimonials-wrap">
+        <button class="nav-arrow nav-left" type="button" aria-label="Previous testimonials">
+          <span aria-hidden="true">&#x2039;</span>
+        </button>
+
+        <div class="t-viewport" id="tViewport">
+          <div class="t-track" id="tTrack"></div>
+        </div>
+
+        <button class="nav-arrow nav-right" type="button" aria-label="Next testimonials">
+          <span aria-hidden="true">&#x203A;</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="featured-block mt-5">
+      <div class="featured-title">FEATURED IN</div>
+
+      <div class="featured-viewport" aria-label="Featured logos">
+        <div class="featured-track" id="featuredTrack"></div>
+      </div>
+
+      <p class="featured-caption mt-4 mb-0">
+        Craft that absolutely<br />
+        speaks for itself.<br />
+      </p>
+    </div>
+  </section>
+
+  <!-- Book a Consultation + Visit Showrooms -->
+  <section class="consult-section py-5" id="book_now">
+    <div class="container">
+      <h2 class="consult-title mb-4">BOOK A CONSULTATION</h2>
+
+      <div class="row g-4 align-items-stretch">
+        <div class="col-12 col-lg-6">
+          <div class="consult-card h-100">
+            <div class="consult-card__toptext">
+              <div class="small">Fill this form with accurate information.</div>
+              <div class="small">Our representatives will contact with you.</div>
+            </div>
+
+            <form id="consultForm" class="consult-form" novalidate>
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <input class="consult-input" type="text" name="firstName" placeholder="FIRST NAME" required />
+                </div>
+                <div class="col-12 col-md-6">
+                  <input class="consult-input" type="text" name="lastName" placeholder="LAST NAME" required />
+                </div>
+
+                <div class="col-12">
+                  <input class="consult-input" type="email" name="email" placeholder="EMAIL" required />
+                </div>
+
+                <div class="col-12">
+                  <input class="consult-input" type="text" name="country" placeholder="COUNTRY" required />
+                </div>
+
+                <div class="col-12">
+                  <input class="consult-input" type="text" name="city" placeholder="CITY" required />
+                </div>
+
+                <div class="col-12 d-flex justify-content-center pt-2">
+                  <button class="consult-submit" type="submit">SUBMIT</button>
+                </div>
+              </div>
+            </form>
+
+            <div class="consult-toast" id="consultToast" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="showrooms-card h-100">
+            <!-- Replace --showrooms-img with your image path -->
+            <div class="showrooms-image-slot"
+              style="--showrooms-img:url('https://media.wired.com/photos/59269cd37034dc5f91bec0f1/3:2/w_2560%2Cc_limit/GoogleMapTA.jpg')">
+            </div>
+            <div class="showrooms-fade"></div>
+
+            <div class="showrooms-overlay">
+              <div class="showrooms-title">VISIT OUR<br />SHOWROOMS</div>
+              <button class="showrooms-btn" type="button"
+                onclick="document.location='Locations.html'">LOCATIONS</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-logo">
+          <div class="footer-logo__pill" aria-label="Durable Furniture logo"></div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-head">EXPLORE</div>
+          <a class="footer-link" href="Home.html">Home</a>
+          <a class="footer-link" href="#shop_now">Shop</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-head">CUSTOMER CARE</div>
+          <a class="footer-link" href="Contact_Us.html">Contact Us</a>
+          <a class="footer-link" href="Terms_of_Service.html">Terms of Service</a>
+          <a class="footer-link" href="Refund_Policy.html">Refund Policy</a>
+          <a class="footer-link" href="About_Us.html">About Us</a>
+          <a class="footer-link" href="FAQs.html">FAQs</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-head">OUR CATALOGUES</div>
+
+          <a class="footer-link" href="https://www.ikea.com/in/en/files/pdf/63/2f/632f6a1b/outdoor_catalogue.pdf"
+            download="Outdoor_Catalogue.pdf" target="_blank" rel="noopener">
+            Outdoor Catalogue
+          </a>
+
+          <a class="footer-link"
+            href="https://cdn.shopify.com/s/files/1/0429/7654/2881/files/Habitt_Works_Catalogue-min.pdf?v=1706016446"
+            download="Works_Catalogue.pdf" target="_blank" rel="noopener">
+            Works Catalogue
+          </a>
+
+          <a class="footer-link"
+            href="https://cdn.shopify.com/s/files/1/0429/7654/2881/files/Kitchen_Catalogue-min.pdf?v=1706016446"
+            download="Kitchen_Catalogue.pdf" target="_blank" rel="noopener">
+            Kitchen Catalogue
+          </a>
+        </div>
+
+
+        <div class="footer-col footer-wide">
+          <div class="footer-mini">
+            RECEIVE OUR NEWSLETTER AND DISCOVER OUR STORIES, COLLECTIONS AND SURPRISES.
+          </div>
+
+          <form class="footer-news" onsubmit="event.preventDefault();">
+            <input class="footer-news__input" type="email" placeholder="ENTER YOUR EMAIL*" required />
+            <button class="footer-news__btn" type="submit">SUBSCRIBE</button>
+          </form>
+
+          <div class="footer-mini mt-3">FOLLOW US</div>
+          <div class="footer-socials" aria-label="Social links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- POPUP MODAL -->
+  <div class="modal fade collection-modal" id="collectionModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content">
+        <div class="row g-0">
+          <div class="col-12 col-lg-5 left-panel">
+            <div class="book-mock" style="--modal-book-img:url('assets/cover.jpg')"
+              aria-label="Collection cover placeholder"></div>
+          </div>
+
+          <div class="col-12 col-lg-7 right-panel">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+            <h2>Collection Book</h2>
+            <div class="subtitle">
+              Discover the art of designing<br />and crafting exclusive pieces.
+            </div>
+
+            <form id="modalForm">
+              <div class="row g-4">
+                <div class="col-12 col-md-6">
+                  <input class="form-control line-input" placeholder="FIRST NAME" />
+                </div>
+                <div class="col-12 col-md-6">
+                  <input class="form-control line-input" placeholder="LAST NAME" />
+                </div>
+                <div class="col-12">
+                  <input class="form-control line-input" placeholder="EMAIL" />
+                </div>
+                <div class="col-12">
+                  <input class="form-control line-input" placeholder="COUNTRY" />
+                </div>
+              </div>
+
+              <div class="small-note">
+                By clicking request, you confirm that you have read and accepted our privacy policy
+              </div>
+
+              <button class="download-btn" id="modalDownloadBtn" type="button">Download Now</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

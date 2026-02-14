@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="logo - light.png" />
+    <style>
+        :root {
+            --auth-bg: #F4EBDD;
+            --auth-card: #2F3A1E;
+            --auth-panel: #7E875B;
+            --auth-panel-2: #6F784F;
+            --auth-cream: #F5EFE6;
+            --auth-text: #F5EFE6;
+            --auth-muted: rgba(245, 239, 230, .78);
+            --auth-line: rgba(245, 239, 230, .45);
+            --auth-shadow: rgba(0, 0, 0, .18);
+        }
+
+        body.auth-page {
+            margin: 0;
+            font-family: "Montserrat", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+            background: var(--auth-bg);
+            color: var(--auth-text);
+        }
+
+        .auth-wrap {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 18px 10px;
+        }
+
+        .auth-card {
+            width: min(380px, 92vw);
+            background: var(--auth-card);
+            border-radius: 32px;
+            padding: 12px 12px 8px;
+            box-shadow: 0 16px 30px var(--auth-shadow);
+        }
+
+        .auth-logo-slot {
+            padding: 6px 6px 4px;
+
+        }
+
+        .auth-logo-inner {
+            height: 54px;
+            border-radius: 14px;
+            background: var(--auth-panel);
+            display: flex;
+            place-items: center;
+            color: rgba(0, 0, 0, .78);
+            font-weight: 500;
+            font-size: 13px;
+            letter-spacing: .01em;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            padding: 8px;
+        }
+
+        .auth-logo-img {
+            max-width: 85%;
+            max-height: 85%;
+            object-fit: contain;
+            display: block;
+        }
+
+        .auth-content {
+            padding: 4px 10px 2px;
+        }
+
+        .auth-title {
+            margin: 4px 0 0;
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: .01em;
+        }
+
+        .auth-subtitle {
+            margin: 0 0 10px;
+            font-size: 12.5px;
+            color: var(--auth-muted);
+            font-weight: 500;
+        }
+
+        .auth-social-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin: 6px 0 10px;
+        }
+
+        .auth-social-btn {
+            height: 44px;
+            border: 0;
+            border-radius: 14px;
+            background: var(--auth-panel-2);
+            display: grid;
+            place-items: center;
+            box-shadow: inset 0 0 0 2px rgba(0, 0, 0, .10);
+            transition: transform .12s ease, filter .12s ease;
+        }
+
+        .auth-social-btn:hover {
+            transform: translateY(-1px);
+            filter: brightness(1.03);
+        }
+
+        .auth-divider {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+            gap: 10px;
+            margin: 6px 0 10px;
+        }
+
+        .auth-divider::before,
+        .auth-divider::after {
+            content: "";
+            height: 2px;
+            background: rgba(245, 239, 230, .30);
+            border-radius: 999px;
+        }
+
+        .auth-divider span {
+            font-size: 13px;
+            color: rgba(245, 239, 230, .70);
+            letter-spacing: .04em;
+        }
+
+        .auth-form {
+            display: grid;
+            gap: 10px;
+        }
+
+        .auth-input {
+            height: 50px;
+            border: 0;
+            border-radius: 14px;
+            background: var(--auth-panel);
+            color: rgba(255, 255, 255, .92);
+            font-size: 16px;
+            padding: 0 16px;
+            outline: none;
+            box-shadow: inset 0 0 0 2px rgba(0, 0, 0, .10);
+        }
+
+        .auth-input::placeholder {
+            color: rgba(255, 255, 255, .72);
+            font-weight: 500;
+        }
+
+        .auth-input.is-soft-invalid {
+            box-shadow: inset 0 0 0 3px rgba(245, 239, 230, .55);
+        }
+
+        .auth-continue {
+            height: 54px;
+            border: 0;
+            border-radius: 14px;
+            background: var(--auth-cream);
+            color: rgba(47, 58, 30, .95);
+            font-size: 18px;
+            font-weight: 800;
+            letter-spacing: .01em;
+            box-shadow: 0 12px 20px rgba(0, 0, 0, .16);
+            transition: transform .12s ease, filter .12s ease;
+        }
+
+        .auth-continue:hover {
+            transform: translateY(-1px);
+            filter: brightness(1.02);
+        }
+
+        .auth-msg {
+            min-height: 14px;
+            font-size: 12px;
+            color: rgba(245, 239, 230, .75);
+            margin-top: -2px;
+            opacity: 0;
+            transition: opacity .18s ease;
+        }
+
+        .auth-msg.show {
+            opacity: 1;
+        }
+
+        .auth-links {
+            width: min(380px, 92vw);
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .auth-link {
+            color: rgba(47, 58, 30, .88);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .auth-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 576px) {
+            .auth-wrap {
+                padding: 16px 12px;
+                gap: 10px;
+            }
+
+            .auth-card {
+                width: min(340px, 94vw);
+                /* slightly smaller on mobile */
+                border-radius: 26px;
+                padding: 12px;
+            }
+
+            .auth-logo-inner {
+                height: 50px;
+                font-size: 12px;
+                border-radius: 12px;
+            }
+
+            .auth-title {
+                font-size: 24px;
+            }
+
+            .auth-subtitle {
+                font-size: 12px;
+            }
+
+            .auth-social-btn {
+                height: 42px;
+            }
+
+            .auth-input {
+                height: 48px;
+                font-size: 15px;
+            }
+
+            .auth-continue {
+                height: 52px;
+                font-size: 17px;
+            }
+
+            .auth-link {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body class="auth-page">
+    <main class="auth-wrap">
+        <section class="auth-card" aria-label="Sign in card">
+            <div class="auth-logo-slot">
+                <div class="auth-logo-inner">
+                    <img class="auth-logo-img" src="form logo.png" alt="Durable Furniture Logo">
+                </div>
+            </div>
+
+            <div class="auth-content">
+                <h1 class="auth-title">Sign In</h1>
+                <p class="auth-subtitle">Sign in or create an account</p>
+
+                <div class="auth-social-row">
+                    <button type="button" class="auth-social-btn" aria-label="Continue with Google">
+                        <span class="auth-icon">
+                            <!-- Google “G” (inline SVG) -->
+                            <svg width="25" height="25" viewBox="0 0 48 48" aria-hidden="true">
+                                <path fill="#EA4335"
+                                    d="M24 9.5c3.54 0 6.72 1.22 9.24 3.62l6.92-6.92C35.9 2.34 30.36 0 24 0 14.62 0 6.54 5.38 2.68 13.22l8.08 6.28C12.62 13.1 17.86 9.5 24 9.5z" />
+                                <path fill="#4285F4"
+                                    d="M46.1 24.5c0-1.58-.14-2.7-.44-3.86H24v7.32h12.66c-.25 2-1.6 5.02-4.58 7.05l7.02 5.44c4.11-3.8 6.99-9.4 6.99-16z" />
+                                <path fill="#FBBC05"
+                                    d="M10.76 28.5A14.96 14.96 0 0 1 10 24c0-1.56.27-3.06.75-4.5l-8.08-6.28A24 24 0 0 0 0 24c0 3.86.92 7.5 2.67 10.78l8.09-6.28z" />
+                                <path fill="#34A853"
+                                    d="M24 48c6.36 0 11.7-2.1 15.6-5.7l-7.02-5.44c-1.93 1.34-4.5 2.27-8.58 2.27-6.14 0-11.38-3.6-13.24-8.5l-8.09 6.28C6.54 42.62 14.62 48 24 48z" />
+                            </svg>
+                        </span>
+                    </button>
+
+                    <button type="button" class="auth-social-btn" aria-label="Continue with Facebook">
+                        <span class="auth-icon">
+                            <!-- Facebook icon (inline SVG) -->
+                            <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true">
+                                <circle cx="24" cy="24" r="20" fill="#1877F2" />
+                                <path fill="#fff"
+                                    d="M26.9 38V26.3h4l.6-4.6h-4.6v-2.9c0-1.3.4-2.2 2.3-2.2h2.5V12.6c-.4-.1-1.9-.2-3.6-.2-3.6 0-6.1 2.2-6.1 6.2v3.1h-4.1v4.6H24V38h2.9z" />
+                            </svg>
+                        </span>
+                    </button>
+                </div>
+
+                <!-- Divider -->
+                <div class="auth-divider" aria-hidden="true">
+                    <span>or</span>
+                </div>
+
+                <!-- Email + Continue -->
+                <form id="authForm" class="auth-form" novalidate>
+                    <input id="email" class="auth-input" type="email" name="email" placeholder="Email"
+                        autocomplete="email" inputmode="email" />
+
+                    <button class="auth-continue" type="submit">Continue</button>
+
+                    <!-- subtle validation message (hidden by default) -->
+                    <div id="authMsg" class="auth-msg" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Bottom links -->
+        <nav class="auth-links" aria-label="Legal links">
+            <a href="Privacy_Policy.html" class="auth-link">Privacy Policy</a>
+            <a href="Terms_of_Service.html" class="auth-link">Terms of Service</a>
+        </nav>
+    </main>
+
+    <script src="script.js">
+        (function initAuthForm() {
+            const form = document.getElementById("authForm");
+            const email = document.getElementById("email");
+            const msg = document.getElementById("authMsg");
+
+            if (!form || !email || !msg) return;
+
+            let timer = null;
+
+            function showMessage(text) {
+                msg.textContent = text;
+                msg.classList.add("show");
+                clearTimeout(timer);
+                timer = setTimeout(() => msg.classList.remove("show"), 2200);
+            }
+
+            form.addEventListener("submit", (e) => {
+                e.preventDefault();
+
+                const value = String(email.value || "").trim();
+
+                email.classList.remove("is-soft-invalid");
+
+                if (!value) {
+                    email.classList.add("is-soft-invalid");
+                    email.focus();
+                    showMessage("Please enter your email.");
+                    return;
+                }
+
+                showMessage("Continue clicked.");
+            });
+        })();
+
+    </script>
+</body>
+</html>
